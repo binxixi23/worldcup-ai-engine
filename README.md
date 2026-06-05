@@ -32,7 +32,7 @@ run_autopilot.bat
 ```
 
 ---
-
+![System Architecture](./architecture.png)
 ## 🇪🇸 Desglose de la Arquitectura en Español
 
 ### 🎯 Descripción General del Proyecto
